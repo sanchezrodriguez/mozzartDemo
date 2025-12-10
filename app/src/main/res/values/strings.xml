@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">mozzart</string>
+    <string name="global_loading_error">Greška pri učitavanju. Pokušajte ponovo.</string>
+    <string name="global_try_again">Pokušaj ponovo</string>
+
+
+    <string name="empty_sport_events">Nema dostupnih sportskih događaja.</string>
+    <string name="empty_matches">Nema mečeva za ovaj sport.</string>
+
+
+    <string name="matches_label_live">MEČEVI UŽIVO</string>
+    <string name="matches_label_prematch">"PREMATCH PONUDA "</string>
+    <string name="today">danas</string>
+    <string name="tomorrow">sutra</string>
+    <string name="weekend">vikend</string>
+    <string name="next_week">sledeće nedelje</string>
+</resources>
